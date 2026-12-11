@@ -68,7 +68,3 @@ Each frame is 2400 bytes (160 x 120 / 8), so `frames.bin` should be 8354400 byte
 
 - Bad Apple!! video and music belong to their original creators.
 - Built with [ESP-IDF](https://github.com/espressif/esp-idf).
-
-## License
-
-Add a license of your choice (for example MIT) for the code in this repo.
