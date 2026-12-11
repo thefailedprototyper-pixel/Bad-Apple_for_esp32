@@ -24,7 +24,7 @@ Plays the Bad Apple!! video on an ESP32-S3 handheld with a 1.8" ST7735 screen (1
 
 ## Build and flash
 
-Requires ESP-IDF v6.1. Change `COM5` to your port.
+Requires ESP-IDF v6.1. Change `COMx` to your port.
 
 1. Build:
 
@@ -35,7 +35,7 @@ idf.py build
 2. Flash the program:
 
 ```
-idf.py -p COM5 flash
+idf.py -p COMx flash
 ```
 
 3. Flash the frames to the data partition (offset `0x210000`):
