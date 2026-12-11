@@ -47,7 +47,7 @@ python -m esptool --chip esp32s3 -p COM5 write_flash 0x210000 frames.bin
 4. Open the monitor:
 
 ```
-idf.py -p COM5 monitor
+idf.py -p COMx monitor
 ```
 
 ## Making `frames.bin`
